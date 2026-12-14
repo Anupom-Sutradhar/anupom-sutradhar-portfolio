@@ -84,8 +84,8 @@ The Alert button displays a CSS-only notification rather than opening a JavaScri
 
 ## Submission Links
 
-- Code repository: [GITHUB_REPO_URL]
-- Live website: [LIVE_URL]
+- Code repository: [https://github.com/Anupom-Sutradhar/anupom-sutradhar-portfolio.git]
+- Live website: [anupom-sutradhar-personal-portfolio.vercel.app]
 
 ## Project Assets
 
