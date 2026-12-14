@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Contact Anupom Sutradhar for software development, collaboration and professional opportunities.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:title" content="Contact | Anupom Sutradhar">
+  <meta property="og:description" content="Contact Anupom Sutradhar for software development, collaboration and professional opportunities.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="[LIVE_URL]/images/profile/profile-portrait.webp">
+  <title>Contact | Anupom Sutradhar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="site-brand">Anupom Sutradhar<span>.</span></a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link nav-link--active" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="mailto:anupomsutradhaar@gmail.com" class="nav-meta">anupomsutradhaar@gmail.com</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="contact-hero" aria-labelledby="contact-heading">
+      <div class="container contact-hero-grid">
+        <div>
+          <span class="eyebrow">Professional Enquiry</span>
+          <h1 id="contact-heading" class="contact-title">Get In Touch</h1>
+        </div>
+        <p>
+          Have a project in mind, a question, or an opportunity to discuss? Feel free to get in touch. I'd be happy to hear from you.
+        </p>
+      </div>
+      <a href="#contact-details-heading" class="scroll-indicator" aria-label="Scroll to Contact Information">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__track" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="contact-section section section--ivory" aria-labelledby="contact-details-heading">
+      <div class="container contact-grid">
+
+        <aside class="contact-information">
+          <span class="eyebrow">Contact Information</span>
+          <h2 id="contact-details-heading" class="section-title contact-details-title">Start a Conversation</h2>
+
+          <dl class="contact-details-list">
+            <div>
+              <dt>Name</dt>
+              <dd>Anupom Sutradhar</dd>
+            </div>
+            <div>
+              <dt>Email</dt>
+              <dd><a href="mailto:anupomsutradhaar@gmail.com">anupomsutradhaar@gmail.com</a></dd>
+            </div>
+            <div>
+              <dt>Phone</dt>
+              <dd><a href="tel:+8801795557062">01795-557062</a></dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Sahi-Eidgah, Sylhet, Bangladesh</dd>
+            </div>
+          </dl>
+
+          <div class="contact-socials">
+            <a href="https://github.com/Anupom-Sutradhar" target="_blank" rel="noopener noreferrer"
+              class="text-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/anupom-sutradhar-0347362a0/" target="_blank"
+              rel="noopener noreferrer" class="text-link">LinkedIn</a>
+            <a href="https://www.behance.net/AnupoomsFrame" target="_blank" rel="noopener noreferrer"
+              class="text-link">Photography on Behance</a>
+          </div>
+
+        </aside>
+
+        <form class="contact-form" id="contact-form" action="https://formsubmit.co/anupomsutradhaar@gmail.com" method="post">
+          <input type="hidden" name="_subject" value="New message from portfolio website">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="[LIVE_URL]/contact.html#form-sent">
+          <input type="text" name="_honey" class="form-honeypot" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <fieldset>
+            <legend>Send a Message</legend>
+
+            <div class="form-grid">
+              <div class="form-group">
+                <label for="full-name">Full Name</label>
+                <input class="form-control" type="text" id="full-name" name="full-name" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email-address">Email Address</label>
+                <input class="form-control" type="email" id="email-address" name="email-address" required>
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="subject">Subject</label>
+                <input class="form-control" type="text" id="subject" name="subject">
+              </div>
+
+              <div class="form-group form-group--full">
+                <label for="message">Message</label>
+                <textarea class="form-control" id="message" name="message" rows="6" required></textarea>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form-options">
+            <legend>Areas of Interest</legend>
+            <label><input type="checkbox" name="interest" value="web-design"> Web Design</label>
+            <label><input type="checkbox" name="interest" value="mobile-development"> Mobile Application Development</label>
+            <label><input type="checkbox" name="interest" value="programming"> Programming</label>
+            <label><input type="checkbox" name="interest" value="database-management"> Database Management</label>
+            <label><input type="checkbox" name="interest" value="ai-ml"> AI/ML</label>
+          </fieldset>
+
+          <fieldset class="form-options">
+            <legend>Preferred Contact Method</legend>
+            <label><input type="radio" name="contact-method" value="email" required checked> Email</label>
+            <label><input type="radio" name="contact-method" value="phone" required> Phone</label>
+          </fieldset>
+
+          <div class="form-group">
+            <label for="department">Department / Course</label>
+            <select class="form-control" id="department" name="department" required>
+              <option value="" disabled selected>Select department</option>
+              <option value="cse">CSE</option>
+              <option value="eee">EEE</option>
+              <option value="ce">CE</option>
+              <option value="bba">BBA</option>
+              <option value="other">Other</option>
+            </select>
+          </div>
+
+          <div class="form-actions">
+            <button type="submit" class="btn btn--primary">Submit</button>
+            <button type="reset" class="btn btn--outline">Reset</button>
+            <a href="#form-alert" class="btn btn--gold">Alert</a>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+    <div id="form-alert" class="form-alert" role="status" aria-live="polite">
+      <div class="form-alert-content">
+        <strong>Contact Form Notice</strong>
+        <p>This is a CSS-based notification. Native form validation is active, but message delivery requires a backend or external form service.</p>
+        <a href="#contact-form" class="form-alert-close">Close</a>
+      </div>
+    </div>
+    <div id="form-sent" class="form-alert" role="status" aria-live="polite">
+      <div class="form-alert-content">
+        <p>Thank you. Your message has been sent.</p>
+        <a href="#contact-form" class="form-alert-close">Close</a>
+      </div>
+    </div>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">Anupom Sutradhar</p>
+          <p class="footer-brand-text">
+            Computer Science and Engineering student at Leading University, Sylhet, focused on software development,
+            mobile applications, and reliable IT solutions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Connect</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:anupomsutradhaar@gmail.com" class="footer-link">anupomsutradhaar@gmail.com</a></li>
+            <li><a href="https://github.com/Anupom-Sutradhar" target="_blank" rel="noopener noreferrer"
+                class="footer-link">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/anupom-sutradhar-0347362a0/" target="_blank"
+                rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+            <li><a href="https://www.behance.net/AnupoomsFrame" target="_blank" rel="noopener noreferrer"
+                class="footer-link" aria-label="Photography portfolio on Behance (opens in a new tab)">Photography on Behance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Anupom Sutradhar. All rights reserved.</p>
+        <p>Sahi-Eidgah, Sylhet, Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

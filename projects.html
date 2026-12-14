@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Software project portfolio by Anupom Sutradhar, including UniFind, BloodBud, a Smart Bangla Compiler, and an Employee Payroll System.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:title" content="Projects | Anupom Sutradhar">
+  <meta property="og:description" content="Software project portfolio by Anupom Sutradhar, including UniFind, BloodBud, a Smart Bangla Compiler, and an Employee Payroll System.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="[LIVE_URL]/images/profile/profile-portrait.webp">
+  <title>Projects | Anupom Sutradhar</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="site-brand">Anupom Sutradhar<span>.</span></a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link nav-link--active" aria-current="page">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="mailto:anupomsutradhaar@gmail.com" class="nav-meta">anupomsutradhaar@gmail.com</a>
+    </div>
+  </header>
+
+  <main>
+
+    <section class="projects-hero" aria-labelledby="projects-heading">
+      <div class="container projects-hero-grid">
+        <div>
+          <span class="eyebrow">Selected Software Work</span>
+          <h1 id="projects-heading" class="projects-title">Projects</h1>
+        </div>
+        <p>
+          A collection of mobile applications, compiler engineering, and desktop software developed through academic
+          study and practical learning.
+        </p>
+      </div>
+      <a href="#unifind" class="scroll-indicator" aria-label="Scroll to UniFind Project">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__track" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <section class="projects-section section section--ivory" aria-label="Software project gallery">
+      <div class="container project-showcase">
+
+        <article class="project-detail-card" id="unifind">
+          <div class="project-detail-header">
+            <span class="project-number">01</span>
+            <div>
+              <h2>UniFind</h2>
+              <p>University Lost and Found Mobile Application</p>
+            </div>
+          </div>
+
+          <div class="project-screenshot-gallery project-screenshot-gallery--mobile">
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/unifind/unifind-cover.webp"
+                alt="UniFind login and sign-up screen" width="702" height="1314" loading="lazy" decoding="async">
+              <figcaption>Main cover · UniFind application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/unifind/unifind-screen-1.webp"
+                alt="UniFind lost and found items screen" width="720" height="1600" loading="lazy" decoding="async">
+              <figcaption>UniFind application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/unifind/unifind-screen-2.webp"
+                alt="UniFind account profile with student details" width="720" height="1535" loading="lazy" decoding="async">
+              <figcaption>UniFind application screen</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-detail-content">
+            <div>
+              <p>A mobile application for reporting and recovering lost and found items within a university community.</p>
+              <h3 class="project-feature-heading">Main Features</h3>
+              <ul class="project-feature-list">
+                <li>Reporting lost and found items</li>
+                <li>Supporting item recovery within a university community</li>
+              </ul>
+            </div>
+            <ul class="tag-list" aria-label="UniFind technologies">
+              <li class="tag">Flutter</li>
+              <li class="tag">Dart</li>
+              <li class="tag">Supabase</li>
+              <li class="tag">PostgreSQL</li>
+            </ul>
+            <a href="https://github.com/Anupom-Sutradhar/Lost-and-found-app" target="_blank"
+              rel="noopener noreferrer" class="text-link">GitHub Repository</a>
+          </div>
+        </article>
+
+        <article class="project-detail-card" id="bloodbud">
+          <div class="project-detail-header">
+            <span class="project-number">02</span>
+            <div>
+              <h2>BloodBud</h2>
+              <p>Blood Donation Mobile Application</p>
+            </div>
+          </div>
+
+          <div class="project-screenshot-gallery project-screenshot-gallery--mobile">
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/bloodbud/bloodbud-cover.webp"
+                alt="BloodBud splash screen logo" width="720" height="1600" loading="lazy" decoding="async">
+              <figcaption>Main cover · BloodBud application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/bloodbud/bloodbud-create-profile.webp"
+                alt="BloodBud donor profile registration form" width="720" height="1640" loading="lazy" decoding="async">
+              <figcaption>BloodBud application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/bloodbud/bloodbud-help-tips.webp"
+                alt="BloodBud pre-donation health tips" width="720" height="1640" loading="lazy" decoding="async">
+              <figcaption>BloodBud application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/bloodbud/bloodbud-donate-blood.webp"
+                alt="BloodBud blood-group donor categories" width="720" height="1640" loading="lazy" decoding="async">
+              <figcaption>BloodBud application screen</figcaption>
+            </figure>
+            <figure class="project-screenshot project-screenshot--portrait">
+              <img src="images/projects/bloodbud/bloodbud-donor-list.webp"
+                alt="BloodBud A-positive donor list" width="720" height="1640" loading="lazy" decoding="async">
+              <figcaption>BloodBud application screen</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-detail-content">
+            <div>
+              <p>A mobile application focused on connecting users with blood donation services.</p>
+              <h3 class="project-feature-heading">Main Features</h3>
+              <ul class="project-feature-list">
+                <li>Mobile access to blood donation services</li>
+                <li>Connecting users interested in blood donation</li>
+              </ul>
+            </div>
+            <ul class="tag-list" aria-label="BloodBud technologies">
+              <li class="tag">Flutter</li>
+              <li class="tag">Dart</li>
+              <li class="tag">Supabase</li>
+            </ul>
+            <a href="https://github.com/Anupom-Sutradhar/Final-Project" target="_blank"
+              rel="noopener noreferrer" class="text-link">GitHub Repository</a>
+          </div>
+        </article>
+
+        <article class="project-detail-card" id="bangla-compiler">
+          <div class="project-detail-header">
+            <span class="project-number">03</span>
+            <div>
+              <h2>A Smart Bangla Programming Compiler</h2>
+              <p>Compiler interface and source-code translation</p>
+            </div>
+          </div>
+
+          <div class="project-screenshot-gallery project-screenshot-gallery--desktop">
+            <figure class="project-screenshot">
+              <img src="images/projects/smart-bangla-compiler/compiler-interface-1.webp"
+                alt="Smart Bangla Compiler terminal output after successful run" width="831" height="537" loading="lazy" decoding="async">
+              <figcaption>Compiler interface</figcaption>
+            </figure>
+            <figure class="project-screenshot">
+              <img src="images/projects/smart-bangla-compiler/compiler-interface-2.webp"
+                alt="Bangla compiler source code in the editor" width="942" height="817" loading="lazy" decoding="async">
+              <figcaption>Compiler interface</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-detail-content">
+            <div>
+              <p>A compiler project that translates Bangla-based source code into Python code.</p>
+              <h3 class="project-feature-heading">Main Features</h3>
+              <ul class="project-feature-list">
+                <li>Lexical analysis and token identification</li>
+                <li>Bangla keywords and Unicode identifiers</li>
+              </ul>
+            </div>
+            <ul class="tag-list" aria-label="Smart Bangla Compiler technologies">
+              <li class="tag">Java</li>
+              <li class="tag">Python</li>
+              <li class="tag">Compiler Design</li>
+            </ul>
+            <a href="https://github.com/Anupom-Sutradhar/Bangla_Compiler" target="_blank"
+              rel="noopener noreferrer" class="text-link">GitHub Repository</a>
+          </div>
+        </article>
+
+        <article class="project-detail-card" id="payroll-system">
+          <div class="project-detail-header">
+            <span class="project-number">04</span>
+            <div>
+              <h2>Employee Payroll System</h2>
+              <p>Java-based employee and payroll management</p>
+            </div>
+          </div>
+
+          <div class="project-screenshot-gallery project-screenshot-gallery--desktop">
+            <figure class="project-screenshot">
+              <img src="images/projects/employee-payroll-system/payroll-interface.webp"
+                alt="Employee Payroll System menu in IDE output window" width="696" height="262" loading="lazy" decoding="async">
+              <figcaption>Main cover · Employee Payroll System interface</figcaption>
+            </figure>
+          </div>
+
+          <div class="project-detail-content">
+            <div>
+              <p>A Java-based employee payroll management project.</p>
+              <h3 class="project-feature-heading">Main Features</h3>
+              <ul class="project-feature-list">
+                <li>Employee information management</li>
+                <li>Payroll management</li>
+              </ul>
+            </div>
+            <ul class="tag-list" aria-label="Employee Payroll System technologies">
+              <li class="tag">Java</li>
+            </ul>
+            <a href="https://github.com/Anupom-Sutradhar/Payroll-System" target="_blank"
+              rel="noopener noreferrer" class="text-link">GitHub Repository</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">Anupom Sutradhar</p>
+          <p class="footer-brand-text">
+            Computer Science and Engineering student at Leading University, Sylhet, focused on software development,
+            mobile applications, and reliable IT solutions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Connect</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:anupomsutradhaar@gmail.com" class="footer-link">anupomsutradhaar@gmail.com</a></li>
+            <li><a href="https://github.com/Anupom-Sutradhar" target="_blank" rel="noopener noreferrer"
+                class="footer-link">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/anupom-sutradhar-0347362a0/" target="_blank"
+                rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+            <li><a href="https://www.behance.net/AnupoomsFrame" target="_blank" rel="noopener noreferrer"
+                class="footer-link" aria-label="Photography portfolio on Behance (opens in a new tab)">Photography on Behance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Anupom Sutradhar. All rights reserved.</p>
+        <p>Sahi-Eidgah, Sylhet, Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Personal portfolio of Anupom Sutradhar — Computer Science and Engineering student, Junior Software Developer, and IT Support specialist.">
+  <meta name="theme-color" content="#F5F1E8">
+  <meta property="og:title" content="Anupom Sutradhar | Personal Portfolio">
+  <meta property="og:description" content="Personal portfolio of Anupom Sutradhar — Computer Science and Engineering student, Junior Software Developer, and IT Support specialist.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="[LIVE_URL]/images/profile/profile-portrait.webp">
+  <title>Anupom Sutradhar | Personal Portfolio</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+  <!-- Google Fonts: Playfair Display, Cormorant Garamond, and Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Inter:wght@400;500;600&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet">
+
+  <!-- Centralized External Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- Minimal Header & Navigation Bar -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="site-brand">Anupom Sutradhar<span>.</span></a>
+
+      <nav class="site-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link nav-link--active" aria-current="page">Home</a></li>
+          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="projects.html" class="nav-link">Projects</a></li>
+          <li><a href="contact.html" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <a href="mailto:anupomsutradhaar@gmail.com" class="nav-meta">anupomsutradhaar@gmail.com</a>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- Asymmetric Editorial Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">Leading University · Department of CSE</span>
+          <h1 id="hero-heading" class="hero-name">Anupom Sutradhar</h1>
+          <p class="hero-role">CSE Student | Junior Software Developer | IT Support</p>
+
+          <p class="hero-intro">
+            Motivated Computer Science and Engineering student with practical experience in
+            software development, mobile application development, database management, and data
+            entry. Skilled in HTML, Flutter, Dart, Java, Python, SQL, and Supabase, with a strong
+            interest in problem-solving and technology-driven solutions—eager to apply analytical
+            thinking and teamwork skills to build reliable digital products.
+          </p>
+
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn--primary">View Projects</a>
+            <a href="contact.html" class="btn btn--outline">Contact Me</a>
+            <a href="cv/Anupom%20Sutradhar%20CV%202026.pdf" download="Anupom Sutradhar CV 2026.pdf"
+              class="btn btn--gold">Download CV</a>
+          </div>
+
+          <div class="hero-socials">
+            <span class="hero-socials-label">Profiles</span>
+            <a href="https://github.com/Anupom-Sutradhar" target="_blank" rel="noopener noreferrer"
+              class="social-link">GitHub</a>
+            <a href="https://www.linkedin.com/in/anupom-sutradhar-0347362a0/" target="_blank" rel="noopener noreferrer"
+              class="social-link">LinkedIn</a>
+            <a href="mailto:anupomsutradhaar@gmail.com" class="social-link">Email</a>
+          </div>
+        </div>
+
+        <figure class="hero-media">
+          <img src="images/profile/profile-portrait.webp"
+            alt="Portrait of Anupom Sutradhar in a black suit and white shirt" class="portrait-image" width="524" height="698" loading="eager" decoding="async">
+        </figure>
+      </div>
+
+      <a href="#featured-projects" class="scroll-indicator" aria-label="Scroll to Featured Projects">
+        <span class="scroll-indicator__text">Scroll</span>
+        <span class="scroll-indicator__track" aria-hidden="true"></span>
+      </a>
+    </section>
+
+    <!-- Featured Projects Preview -->
+    <section id="featured-projects" class="section section--ivory reveal-on-scroll"
+      aria-labelledby="featured-projects-heading">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Selected Software Work</span>
+            <h2 id="featured-projects-heading" class="section-title">Featured Projects</h2>
+            <p class="section-subtitle">
+              A curated preview of mobile applications, compiler engineering, and desktop software built during my
+              academic and practical journey.
+            </p>
+          </div>
+          <a href="projects.html" class="section-link">All Four Projects</a>
+        </div>
+
+        <div class="projects-grid">
+
+          <!-- Featured Project 1 -->
+          <article class="project-card">
+            <div class="project-media project-media--portrait">
+              <figure class="project-preview-figure">
+                <img src="images/projects/unifind/unifind-cover.webp"
+                  alt="UniFind login and sign-up screen" width="702" height="1314" loading="lazy" decoding="async">
+              </figure>
+            </div>
+            <div class="project-body">
+              <span class="project-number">01</span>
+              <h3 class="project-title">UniFind – University Lost and Found Mobile Application</h3>
+              <p class="project-desc">
+                A mobile application for reporting and recovering lost and found items within a university community.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in UniFind">
+                <li class="tag">Flutter</li>
+                <li class="tag">Dart</li>
+                <li class="tag">Supabase</li>
+                <li class="tag">PostgreSQL</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Anupom-Sutradhar/Lost-and-found-app" target="_blank"
+                  rel="noopener noreferrer" class="text-link">GitHub Repository</a>
+                <a href="projects.html#unifind" class="text-link">Project Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Project 2 -->
+          <article class="project-card">
+            <div class="project-media project-media--portrait">
+              <figure class="project-preview-figure">
+                <img src="images/projects/bloodbud/bloodbud-cover.webp"
+                  alt="BloodBud mobile application interface main cover screenshot" width="720" height="1600" loading="lazy" decoding="async">
+              </figure>
+            </div>
+            <div class="project-body">
+              <span class="project-number">02</span>
+              <h3 class="project-title">BloodBud – Blood Donation Mobile Application</h3>
+              <p class="project-desc">
+                A mobile application focused on connecting users with blood donation services.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in BloodBud">
+                <li class="tag">Flutter</li>
+                <li class="tag">Dart</li>
+                <li class="tag">Supabase</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Anupom-Sutradhar/Final-Project" target="_blank" rel="noopener noreferrer"
+                  class="text-link">GitHub Repository</a>
+                <a href="projects.html#bloodbud" class="text-link">Project Details</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Featured Project 3 -->
+          <article class="project-card">
+            <div class="project-media">
+              <figure class="project-preview-figure">
+                <img src="images/projects/smart-bangla-compiler/compiler-interface-1.webp"
+                  alt="Smart Bangla Compiler interface screenshot" width="831" height="537" loading="lazy" decoding="async">
+              </figure>
+            </div>
+            <div class="project-body">
+              <span class="project-number">03</span>
+              <h3 class="project-title">A Smart Bangla Programming Compiler</h3>
+              <p class="project-desc">
+                Translates Bangla-based source code into Python code with lexical analysis, token identification,
+                Bangla
+                keywords, and Unicode identifiers.
+              </p>
+              <ul class="tag-list" aria-label="Technologies used in A Smart Bangla Programming Compiler">
+                <li class="tag">Java</li>
+                <li class="tag">Python</li>
+                <li class="tag">Compiler Design</li>
+              </ul>
+              <div class="project-links">
+                <a href="https://github.com/Anupom-Sutradhar/Bangla_Compiler" target="_blank" rel="noopener noreferrer"
+                  class="text-link">GitHub Repository</a>
+                <a href="projects.html#bangla-compiler" class="text-link">Project Details</a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <div class="projects-footer-cta">
+          <a href="projects.html" class="btn btn--outline">Explore All Four Projects</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Professional Footer -->
+  <footer class="site-footer reveal-on-scroll">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <p class="footer-brand-title">Anupom Sutradhar</p>
+          <p class="footer-brand-text">
+            Computer Science and Engineering student at Leading University, Sylhet, focused on software development,
+            mobile applications, and reliable IT solutions.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Navigation</h2>
+          <ul class="footer-list">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h2 class="footer-heading">Connect</h2>
+          <ul class="footer-list">
+            <li><a href="mailto:anupomsutradhaar@gmail.com" class="footer-link">anupomsutradhaar@gmail.com</a></li>
+            <li><a href="https://github.com/Anupom-Sutradhar" target="_blank" rel="noopener noreferrer"
+                class="footer-link">GitHub</a></li>
+            <li><a href="https://www.linkedin.com/in/anupom-sutradhar-0347362a0/" target="_blank"
+                rel="noopener noreferrer" class="footer-link">LinkedIn</a></li>
+            <li><a href="https://www.behance.net/AnupoomsFrame" target="_blank" rel="noopener noreferrer"
+                class="footer-link" aria-label="Photography portfolio on Behance (opens in a new tab)">Photography on Behance</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Anupom Sutradhar. All rights reserved.</p>
+        <p>Sahi-Eidgah, Sylhet, Bangladesh</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>
